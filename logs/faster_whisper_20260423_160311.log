@@ -1,0 +1,46 @@
+warning: Failed to parse `pyproject.toml` during settings discovery:
+  TOML parse error at line 21, column 1
+     |
+  21 | venv = ".venv"
+     | ^^^^
+  unknown field `venv`, expected one of `required-version`, `native-tls`, `offline`, `no-cache`, `cache-dir`, `preview`, `python-preference`, `python-downloads`, `concurrent-downloads`, `concurrent-builds`, `concurrent-installs`, `index`, `index-url`, `extra-index-url`, `no-index`, `find-links`, `index-strategy`, `keyring-provider`, `http-proxy`, `https-proxy`, `no-proxy`, `allow-insecure-host`, `resolution`, `prerelease`, `fork-strategy`, `dependency-metadata`, `config-settings`, `config-settings-package`, `no-build-isolation`, `no-build-isolation-package`, `extra-build-dependencies`, `extra-build-variables`, `exclude-newer`, `exclude-newer-package`, `link-mode`, `compile-bytecode`, `no-sources`, `no-sources-package`, `upgrade`, `upgrade-package`, `reinstall`, `reinstall-package`, `no-build`, `no-build-package`, `no-binary`, `no-binary-package`, `torch-backend`, `python-install-mirror`, `pypy-install-mirror`, `python-downloads-json-url`, `publish-url`, `trusted-publishing`, `check-url`, `add-bounds`, `pip`, `cache-keys`, `override-dependencies`, `exclude-dependencies`, `constraint-dependencies`, `build-constraint-dependencies`, `environments`, `required-environments`, `conflicts`, `workspace`, `sources`, `managed`, `package`, `default-groups`, `dependency-groups`, `dev-dependencies`, `build-backend`
+
+
+============================================================
+  faster-whisper  |  model=small  |  device=cuda  |  compute=float16
+============================================================
+  Model loaded in 50.2s
+  ...50 segments processed (599s / 2222s)
+  ...100 segments processed (976s / 2222s)
+  ...150 segments processed (1152s / 2222s)
+  ...200 segments processed (1279s / 2222s)
+  ...250 segments processed (1598s / 2222s)
+  ...300 segments processed (1916s / 2222s)
+  ...350 segments processed (2111s / 2222s)
+
+  Transcription done in 60.6s  |  RTF=0.027  (2.7% of real-time)
+  Language detected: en (100.0% confidence)
+  Segments: 379  |  Words: 3229
+  Saved -> results/01-faster-whisper/small
+
+============================================================
+  faster-whisper  |  model=medium  |  device=cuda  |  compute=float16
+============================================================
+  Model loaded in 177.2s
+  ...50 segments processed (280s / 2222s)
+  ...100 segments processed (478s / 2222s)
+  ...150 segments processed (790s / 2222s)
+  ...200 segments processed (1059s / 2222s)
+  ...250 segments processed (1202s / 2222s)
+  ...300 segments processed (1358s / 2222s)
+  ...350 segments processed (1522s / 2222s)
+  ...400 segments processed (1776s / 2222s)
+  ...450 segments processed (1997s / 2222s)
+  ...500 segments processed (2151s / 2222s)
+
+  Transcription done in 142.5s  |  RTF=0.064  (6.4% of real-time)
+  Language detected: en (100.0% confidence)
+  Segments: 518  |  Words: 3374
+  Saved -> results/01-faster-whisper/medium
+
+All faster-whisper runs complete.

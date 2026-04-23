@@ -1,0 +1,29 @@
+{
+  "tool": "vosk",
+  "install_method": "pip install vosk (pre-installed in .venv)",
+  "install_time_min": 1,
+  "model_download": "manual — wget/urllib from alphacephei.com, unzip",
+  "model_download_size_mb": { "small": 40, "large": 1800 },
+  "model_download_time_s": {
+    "small": "~10s",
+    "large_observed": 1680,
+    "large_note": "28 min download at ~1 MB/s on observed connection"
+  },
+  "first_run_friction": "low for small model; large model is a significant 1.8 GB download",
+  "setup_steps": [
+    "pip install vosk",
+    "Download model zip from https://alphacephei.com/vosk/models",
+    "unzip into a local directory",
+    "Pass model directory path to vosk.Model()"
+  ],
+  "config_required": false,
+  "gpu_required": false,
+  "gpu_helps": false,
+  "notes": "Entirely CPU-based. No GPU needed. Small model is near-instant to set up; large model requires significant download and unzip time (~30 min total including extraction). Pure offline after download.",
+  "actual_observed": {
+    "small_model_load_s": 0.2,
+    "small_transcribe_s": 121.8,
+    "large_model_load_s": 10.1,
+    "large_transcribe_s": 1468.0
+  }
+}

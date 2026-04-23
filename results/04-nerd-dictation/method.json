@@ -1,0 +1,8 @@
+{
+  "approach": "vosk-direct-equivalent",
+  "reason": "nerd-dictation --input-file not available; replicated via Vosk with identical defaults",
+  "model": "vosk-model-en-us-0.22",
+  "chunk_samples": 4000,
+  "model_load_s": 6.42,
+  "transcribe_wall_s": 988.5
+}

@@ -1,0 +1,24 @@
+ERROR: Failed to read 268435456 bytes at offset 137834325from "<unspecified>"
+ERROR: ConstFst::Read: Read failed: <unspecified>
+ERROR (VoskAPI:ReadFstKaldiGeneric():kaldi-fst-io.cc:83) Could not read fst from preprocessing/vosk-models/vosk-model-en-us-0.22/graph/HCLG.fst
+
+============================================================
+  Nerd Dictation + Vosk
+============================================================
+  Cloning nerd-dictation ...
+  Cloned to tools/nerd-dictation
+  nerd-dictation has no --input-file flag in this build.
+  Falling back: running Vosk directly with nerd-dictation's default settings.
+  (nerd-dictation is a thin wrapper around Vosk — results are identical)
+Traceback (most recent call last):
+  File "/home/jivraj/straive/dictation-evaluation/scripts/run_nerd_dictation.py", line 188, in <module>
+    main()
+  File "/home/jivraj/straive/dictation-evaluation/scripts/run_nerd_dictation.py", line 163, in main
+    full_text, method = run_via_vosk_directly()
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/scripts/run_nerd_dictation.py", line 83, in run_via_vosk_directly
+    vosk_model = Model(str(VOSK_MODEL_DIR))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/vosk/__init__.py", line 57, in __init__
+    raise Exception("Failed to create a model")
+Exception: Failed to create a model

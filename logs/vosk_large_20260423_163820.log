@@ -1,0 +1,10 @@
+Loading model...
+Model loaded in 10.1s
+  ...50 segments (324s / 2222s)
+  ...100 segments (726s / 2222s)
+  ...150 segments (1062s / 2222s)
+  ...200 segments (1529s / 2222s)
+  ...250 segments (1928s / 2222s)
+
+Done in 1468.0s | RTF=0.661 | Words: 3401
+Saved -> results/02-vosk/vosk-model-en-us-0.22

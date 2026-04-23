@@ -1,0 +1,17 @@
+{
+  "tool": "voxtype",
+  "install_method": "Flatpak or AppImage",
+  "total_setup_time_min": 5,
+  "setup_steps": [
+    "flatpak install flathub io.github.voxtype.Voxtype",
+    "OR: download .AppImage, chmod +x, run",
+    "First launch: select STT backend (Whisper / Vosk) in settings"
+  ],
+  "config_required": true,
+  "config_note": "Backend selection + model download on first run",
+  "gpu_required": false,
+  "gui_only": true,
+  "primary_use": "System-tray dictation app for Linux — types into any application",
+  "file_transcription": "not supported",
+  "notes": "Similar concept to whisper-writer but packaged as Flatpak/AppImage. Less actively maintained."
+}

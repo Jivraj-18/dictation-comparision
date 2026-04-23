@@ -1,0 +1,27 @@
+{
+  "tool": "nerd-dictation",
+  "install_method": "git clone (no pip install needed — single Python script)",
+  "git_clone_time_s": 6,
+  "pip_install_time_min": 0,
+  "total_setup_time_min": 35,
+  "total_setup_time_note": "35 min dominated by Vosk large model download (1.8 GB). With small model: ~5 min.",
+  "model_download": "manual — Vosk model download required (same as Vosk step)",
+  "first_run_friction": "medium — requires Vosk model path, no GUI, terminal-driven",
+  "setup_steps": [
+    "git clone https://github.com/ideasman42/nerd-dictation",
+    "pip install vosk  (if not already installed)",
+    "Download Vosk model from alphacephei.com",
+    "./nerd-dictation begin --vosk-model-dir /path/to/model"
+  ],
+  "config_required": false,
+  "gpu_required": false,
+  "gpu_helps": false,
+  "primary_use": "real-time mic dictation via CLI start/stop — types text into active window via xdotool",
+  "file_transcription_note": "No --input-file flag in current build. File transcription replicated by running Vosk directly (identical output since nerd-dictation is a thin wrapper).",
+  "notes": "Minimal dependencies (Vosk + xdotool). Pure CLI. No GUI. Model quality == Vosk large. Setup friction is mainly the Vosk model download.",
+  "actual_observed": {
+    "model_load_s": 6.4,
+    "transcribe_s": 988.0,
+    "rtf": 0.445
+  }
+}

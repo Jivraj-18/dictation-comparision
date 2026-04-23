@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+
+# Audio files (large binaries)
+*.wav
+*.opus
+*.mp3
+*.flac
+
+# Vosk model downloads (multi-GB)
+preprocessing/vosk-models/
+
+# Cloned tool repos (fetched at runtime)
+tools/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temp chunk files from Parakeet
+/tmp/parakeet_chunks_*/
+
+# OS
+.DS_Store
+Thumbs.db

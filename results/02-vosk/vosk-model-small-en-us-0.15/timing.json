@@ -1,0 +1,14 @@
+{
+  "tool": "vosk",
+  "model_name": "vosk-model-small-en-us-0.15",
+  "model_description": "Small (~40 MB) \u2014 fast, suitable for edge/embedded",
+  "audio_duration_s": 2222.089,
+  "chunk_samples": 4000,
+  "chunk_duration_ms": 250.0,
+  "model_load_s": 0.23,
+  "transcribe_wall_s": 121.76,
+  "rtf": 0.0548,
+  "final_segment_count": 356,
+  "partial_count": 5709,
+  "word_count": 3604
+}

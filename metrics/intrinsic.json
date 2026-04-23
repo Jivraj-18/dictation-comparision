@@ -1,0 +1,746 @@
+{
+  "aistudio": {
+    "label": "aistudio",
+    "word_count": 2905,
+    "unique_words": 692,
+    "type_token_ratio": 0.2382,
+    "sentence_count_approx": 343,
+    "avg_words_per_sentence": 8.5,
+    "avg_word_length": 3.94,
+    "repeated_3gram_rate": 0.0303,
+    "top_20_words": [
+      [
+        "the",
+        114
+      ],
+      [
+        "a",
+        76
+      ],
+      [
+        "to",
+        74
+      ],
+      [
+        "and",
+        74
+      ],
+      [
+        "that",
+        71
+      ],
+      [
+        "it",
+        64
+      ],
+      [
+        "uh",
+        63
+      ],
+      [
+        "i",
+        62
+      ],
+      [
+        "is",
+        57
+      ],
+      [
+        "you",
+        54
+      ],
+      [
+        "okay",
+        52
+      ],
+      [
+        "this",
+        37
+      ],
+      [
+        "on",
+        36
+      ],
+      [
+        "of",
+        36
+      ],
+      [
+        "so",
+        34
+      ],
+      [
+        "in",
+        34
+      ],
+      [
+        "yeah",
+        27
+      ],
+      [
+        "with",
+        26
+      ],
+      [
+        "we",
+        25
+      ],
+      [
+        "no",
+        25
+      ]
+    ],
+    "char_count": 15151
+  },
+  "01-faster-whisper/medium": {
+    "label": "01-faster-whisper/medium",
+    "word_count": 3374,
+    "unique_words": 753,
+    "type_token_ratio": 0.2232,
+    "sentence_count_approx": 366,
+    "avg_words_per_sentence": 9.2,
+    "avg_word_length": 4.01,
+    "repeated_3gram_rate": 0.0362,
+    "top_20_words": [
+      [
+        "the",
+        142
+      ],
+      [
+        "it",
+        98
+      ],
+      [
+        "a",
+        91
+      ],
+      [
+        "to",
+        88
+      ],
+      [
+        "that",
+        87
+      ],
+      [
+        "and",
+        80
+      ],
+      [
+        "i",
+        73
+      ],
+      [
+        "is",
+        65
+      ],
+      [
+        "you",
+        62
+      ],
+      [
+        "on",
+        50
+      ],
+      [
+        "this",
+        43
+      ],
+      [
+        "okay",
+        42
+      ],
+      [
+        "of",
+        40
+      ],
+      [
+        "so",
+        39
+      ],
+      [
+        "in",
+        39
+      ],
+      [
+        "will",
+        37
+      ],
+      [
+        "with",
+        30
+      ],
+      [
+        "be",
+        27
+      ],
+      [
+        "not",
+        24
+      ],
+      [
+        "need",
+        24
+      ]
+    ],
+    "char_count": 17689
+  },
+  "01-faster-whisper/small": {
+    "label": "01-faster-whisper/small",
+    "word_count": 3229,
+    "unique_words": 730,
+    "type_token_ratio": 0.2261,
+    "sentence_count_approx": 399,
+    "avg_words_per_sentence": 8.1,
+    "avg_word_length": 4.0,
+    "repeated_3gram_rate": 0.0338,
+    "top_20_words": [
+      [
+        "the",
+        134
+      ],
+      [
+        "to",
+        95
+      ],
+      [
+        "a",
+        87
+      ],
+      [
+        "it",
+        84
+      ],
+      [
+        "that",
+        83
+      ],
+      [
+        "i",
+        78
+      ],
+      [
+        "and",
+        76
+      ],
+      [
+        "is",
+        66
+      ],
+      [
+        "you",
+        62
+      ],
+      [
+        "on",
+        48
+      ],
+      [
+        "okay",
+        45
+      ],
+      [
+        "this",
+        41
+      ],
+      [
+        "in",
+        39
+      ],
+      [
+        "of",
+        39
+      ],
+      [
+        "will",
+        37
+      ],
+      [
+        "so",
+        36
+      ],
+      [
+        "be",
+        27
+      ],
+      [
+        "with",
+        27
+      ],
+      [
+        "yeah",
+        25
+      ],
+      [
+        "need",
+        24
+      ]
+    ],
+    "char_count": 16829
+  },
+  "02-vosk/vosk-model-en-us-0.22": {
+    "label": "02-vosk/vosk-model-en-us-0.22",
+    "word_count": 3401,
+    "unique_words": 995,
+    "type_token_ratio": 0.2926,
+    "sentence_count_approx": 1,
+    "avg_words_per_sentence": 3401.0,
+    "avg_word_length": 4.02,
+    "repeated_3gram_rate": 0.0191,
+    "top_20_words": [
+      [
+        "the",
+        189
+      ],
+      [
+        "and",
+        100
+      ],
+      [
+        "to",
+        98
+      ],
+      [
+        "that",
+        90
+      ],
+      [
+        "a",
+        86
+      ],
+      [
+        "it",
+        69
+      ],
+      [
+        "i",
+        67
+      ],
+      [
+        "of",
+        66
+      ],
+      [
+        "you",
+        62
+      ],
+      [
+        "is",
+        57
+      ],
+      [
+        "on",
+        49
+      ],
+      [
+        "this",
+        39
+      ],
+      [
+        "will",
+        35
+      ],
+      [
+        "be",
+        33
+      ],
+      [
+        "in",
+        32
+      ],
+      [
+        "so",
+        31
+      ],
+      [
+        "he",
+        27
+      ],
+      [
+        "but",
+        25
+      ],
+      [
+        "one",
+        24
+      ],
+      [
+        "for",
+        23
+      ]
+    ],
+    "char_count": 17178
+  },
+  "02-vosk/vosk-model-small-en-us-0.15": {
+    "label": "02-vosk/vosk-model-small-en-us-0.15",
+    "word_count": 3604,
+    "unique_words": 955,
+    "type_token_ratio": 0.265,
+    "sentence_count_approx": 1,
+    "avg_words_per_sentence": 3604.0,
+    "avg_word_length": 3.89,
+    "repeated_3gram_rate": 0.0161,
+    "top_20_words": [
+      [
+        "the",
+        173
+      ],
+      [
+        "a",
+        117
+      ],
+      [
+        "to",
+        98
+      ],
+      [
+        "and",
+        95
+      ],
+      [
+        "that",
+        90
+      ],
+      [
+        "it",
+        72
+      ],
+      [
+        "you",
+        69
+      ],
+      [
+        "on",
+        68
+      ],
+      [
+        "is",
+        56
+      ],
+      [
+        "i",
+        52
+      ],
+      [
+        "of",
+        50
+      ],
+      [
+        "in",
+        42
+      ],
+      [
+        "this",
+        39
+      ],
+      [
+        "be",
+        39
+      ],
+      [
+        "okay",
+        35
+      ],
+      [
+        "will",
+        32
+      ],
+      [
+        "he",
+        30
+      ],
+      [
+        "im",
+        30
+      ],
+      [
+        "ah",
+        29
+      ],
+      [
+        "are",
+        28
+      ]
+    ],
+    "char_count": 17729
+  },
+  "03-whisper-writer": {
+    "label": "03-whisper-writer",
+    "word_count": 3283,
+    "unique_words": 743,
+    "type_token_ratio": 0.2263,
+    "sentence_count_approx": 258,
+    "avg_words_per_sentence": 12.7,
+    "avg_word_length": 3.94,
+    "repeated_3gram_rate": 0.0347,
+    "top_20_words": [
+      [
+        "the",
+        137
+      ],
+      [
+        "a",
+        92
+      ],
+      [
+        "to",
+        91
+      ],
+      [
+        "that",
+        82
+      ],
+      [
+        "it",
+        80
+      ],
+      [
+        "and",
+        77
+      ],
+      [
+        "i",
+        71
+      ],
+      [
+        "is",
+        65
+      ],
+      [
+        "you",
+        63
+      ],
+      [
+        "on",
+        52
+      ],
+      [
+        "okay",
+        52
+      ],
+      [
+        "of",
+        44
+      ],
+      [
+        "this",
+        43
+      ],
+      [
+        "so",
+        38
+      ],
+      [
+        "will",
+        36
+      ],
+      [
+        "in",
+        36
+      ],
+      [
+        "we",
+        33
+      ],
+      [
+        "be",
+        27
+      ],
+      [
+        "with",
+        26
+      ],
+      [
+        "can",
+        25
+      ]
+    ],
+    "char_count": 16685
+  },
+  "04-nerd-dictation": {
+    "label": "04-nerd-dictation",
+    "word_count": 3401,
+    "unique_words": 995,
+    "type_token_ratio": 0.2926,
+    "sentence_count_approx": 1,
+    "avg_words_per_sentence": 3401.0,
+    "avg_word_length": 4.02,
+    "repeated_3gram_rate": 0.0191,
+    "top_20_words": [
+      [
+        "the",
+        189
+      ],
+      [
+        "and",
+        100
+      ],
+      [
+        "to",
+        98
+      ],
+      [
+        "that",
+        90
+      ],
+      [
+        "a",
+        86
+      ],
+      [
+        "it",
+        69
+      ],
+      [
+        "i",
+        67
+      ],
+      [
+        "of",
+        66
+      ],
+      [
+        "you",
+        62
+      ],
+      [
+        "is",
+        57
+      ],
+      [
+        "on",
+        49
+      ],
+      [
+        "this",
+        39
+      ],
+      [
+        "will",
+        35
+      ],
+      [
+        "be",
+        33
+      ],
+      [
+        "in",
+        32
+      ],
+      [
+        "so",
+        31
+      ],
+      [
+        "he",
+        27
+      ],
+      [
+        "but",
+        25
+      ],
+      [
+        "one",
+        24
+      ],
+      [
+        "for",
+        23
+      ]
+    ],
+    "char_count": 17178
+  },
+  "06-parakeet-v3": {
+    "label": "06-parakeet-v3",
+    "word_count": 3597,
+    "unique_words": 780,
+    "type_token_ratio": 0.2168,
+    "sentence_count_approx": 367,
+    "avg_words_per_sentence": 9.8,
+    "avg_word_length": 3.9,
+    "repeated_3gram_rate": 0.0339,
+    "top_20_words": [
+      [
+        "the",
+        138
+      ],
+      [
+        "uh",
+        136
+      ],
+      [
+        "it",
+        93
+      ],
+      [
+        "a",
+        90
+      ],
+      [
+        "to",
+        90
+      ],
+      [
+        "that",
+        84
+      ],
+      [
+        "i",
+        83
+      ],
+      [
+        "and",
+        79
+      ],
+      [
+        "is",
+        67
+      ],
+      [
+        "you",
+        64
+      ],
+      [
+        "okay",
+        58
+      ],
+      [
+        "on",
+        52
+      ],
+      [
+        "this",
+        46
+      ],
+      [
+        "so",
+        42
+      ],
+      [
+        "of",
+        39
+      ],
+      [
+        "in",
+        38
+      ],
+      [
+        "will",
+        36
+      ],
+      [
+        "um",
+        35
+      ],
+      [
+        "yeah",
+        32
+      ],
+      [
+        "with",
+        31
+      ]
+    ],
+    "char_count": 18330
+  }
+}

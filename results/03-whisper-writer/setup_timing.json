@@ -1,0 +1,27 @@
+{
+  "tool": "whisper-writer",
+  "install_method": "git clone + pip install -r requirements.txt",
+  "git_clone_time_s": 8,
+  "pip_install_time_min": 2,
+  "total_setup_time_min": 3,
+  "model_download": "same as faster-whisper (base.en, auto on first run)",
+  "first_run_friction": "low — clone, install, run hotkey app",
+  "setup_steps": [
+    "git clone https://github.com/savbell/whisper-writer",
+    "pip install -r requirements.txt",
+    "python run.py  (hotkey-triggered GUI tray app)",
+    "Press hotkey to start/stop dictation"
+  ],
+  "config_required": true,
+  "config_note": "Settings via GUI dialog on first run (model size, language, hotkey)",
+  "gpu_required": false,
+  "gpu_helps": true,
+  "primary_use": "real-time mic dictation via hotkey — NOT a file transcriber",
+  "file_transcription_note": "File transcription replicated by running faster-whisper with whisper-writer default params (model=base.en, beam_size=5, VAD on)",
+  "notes": "Easiest real-time dictation tool to set up. Tray icon + hotkey workflow. Underlying engine is faster-whisper so quality == faster-whisper/base.en.",
+  "actual_observed": {
+    "model_load_s": 26.7,
+    "transcribe_s": 75.6,
+    "rtf": 0.034
+  }
+}

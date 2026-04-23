@@ -1,0 +1,14 @@
+{
+  "tool": "vosk",
+  "model_name": "vosk-model-en-us-0.22",
+  "model_description": "Large (~1.8 GB) \u2014 highest accuracy for US English",
+  "audio_duration_s": 2222.089,
+  "chunk_samples": 4000,
+  "chunk_duration_ms": 250.0,
+  "model_load_s": 10.12,
+  "transcribe_wall_s": 1468.01,
+  "rtf": 0.6606,
+  "final_segment_count": 290,
+  "partial_count": 6482,
+  "word_count": 3401
+}

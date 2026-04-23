@@ -1,0 +1,74 @@
+{
+  "aistudio": {
+    "01-faster-whisper/medium": 0.3021,
+    "01-faster-whisper/small": 0.3258,
+    "02-vosk/vosk-model-en-us-0.22": 0.4888,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.5147,
+    "03-whisper-writer": 0.3364,
+    "04-nerd-dictation": 0.4888,
+    "06-parakeet-v3": 0.3014
+  },
+  "01-faster-whisper/medium": {
+    "aistudio": 0.3021,
+    "01-faster-whisper/small": 0.0937,
+    "02-vosk/vosk-model-en-us-0.22": 0.286,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.3202,
+    "03-whisper-writer": 0.1295,
+    "04-nerd-dictation": 0.286,
+    "06-parakeet-v3": 0.1109
+  },
+  "01-faster-whisper/small": {
+    "aistudio": 0.3258,
+    "01-faster-whisper/medium": 0.0937,
+    "02-vosk/vosk-model-en-us-0.22": 0.2947,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.3387,
+    "03-whisper-writer": 0.1159,
+    "04-nerd-dictation": 0.2947,
+    "06-parakeet-v3": 0.1455
+  },
+  "02-vosk/vosk-model-en-us-0.22": {
+    "aistudio": 0.4888,
+    "01-faster-whisper/medium": 0.286,
+    "01-faster-whisper/small": 0.2947,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.2844,
+    "03-whisper-writer": 0.2715,
+    "04-nerd-dictation": 0.0,
+    "06-parakeet-v3": 0.2869
+  },
+  "02-vosk/vosk-model-small-en-us-0.15": {
+    "aistudio": 0.5147,
+    "01-faster-whisper/medium": 0.3202,
+    "01-faster-whisper/small": 0.3387,
+    "02-vosk/vosk-model-en-us-0.22": 0.2844,
+    "03-whisper-writer": 0.2997,
+    "04-nerd-dictation": 0.2759,
+    "06-parakeet-v3": 0.3055
+  },
+  "03-whisper-writer": {
+    "aistudio": 0.3364,
+    "01-faster-whisper/medium": 0.1295,
+    "01-faster-whisper/small": 0.1159,
+    "02-vosk/vosk-model-en-us-0.22": 0.2715,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.2997,
+    "04-nerd-dictation": 0.2861,
+    "06-parakeet-v3": 0.1616
+  },
+  "04-nerd-dictation": {
+    "aistudio": 0.4888,
+    "01-faster-whisper/medium": 0.286,
+    "01-faster-whisper/small": 0.2947,
+    "02-vosk/vosk-model-en-us-0.22": 0.0,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.2759,
+    "03-whisper-writer": 0.2861,
+    "06-parakeet-v3": 0.2869
+  },
+  "06-parakeet-v3": {
+    "aistudio": 0.3014,
+    "01-faster-whisper/medium": 0.1109,
+    "01-faster-whisper/small": 0.1455,
+    "02-vosk/vosk-model-en-us-0.22": 0.2869,
+    "02-vosk/vosk-model-small-en-us-0.15": 0.3055,
+    "03-whisper-writer": 0.1616,
+    "04-nerd-dictation": 0.2869
+  }
+}

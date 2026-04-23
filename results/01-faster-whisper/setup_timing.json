@@ -1,0 +1,23 @@
+{
+  "tool": "faster-whisper",
+  "install_method": "pip install faster-whisper (pre-installed in .venv)",
+  "install_time_min": 1,
+  "model_download": "automatic on first run (no manual step)",
+  "model_download_size_mb": { "small": 461, "medium": 1457 },
+  "model_download_time_s": { "small": "~30s", "medium": "~90s" },
+  "first_run_friction": "zero — pip install + run script",
+  "setup_steps": [
+    "pip install faster-whisper",
+    "run script — model auto-downloads to ~/.cache/huggingface/hub/"
+  ],
+  "config_required": false,
+  "gpu_required": false,
+  "gpu_helps": true,
+  "notes": "Easiest of all CLI tools. Model auto-download is transparent. GPU gives 20x speedup (RTF 0.027 vs ~0.5 CPU).",
+  "actual_observed": {
+    "small_model_load_s": 50.2,
+    "small_transcribe_s": 60.6,
+    "medium_model_load_s": 177.2,
+    "medium_transcribe_s": 142.5
+  }
+}

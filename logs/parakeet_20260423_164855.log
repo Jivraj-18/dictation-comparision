@@ -1,0 +1,56 @@
+[NeMo W 2026-04-23 16:49:15 megatron_init:62] Megatron num_microbatches_calculator not found, using Apex version.
+OneLogger: Setting error_handling_strategy to DISABLE_QUIETLY_AND_REPORT_METRIC_ERROR for rank (rank=0) with OneLogger disabled. To override: explicitly set error_handling_strategy parameter.
+No exporters were provided. This means that no telemetry data will be collected.
+
+============================================================
+  Parakeet  |  model=nvidia/parakeet-tdt-0.6b-v3
+  Device: CUDA (RTX 2050 / 4 GB VRAM)
+============================================================
+  PyTorch 2.11.0+cu130  |  CUDA available: False
+
+  Loading nvidia/parakeet-tdt-0.6b-v3 ...
+[NeMo I 2026-04-23 16:49:42 mixins:184] Tokenizer SentencePieceTokenizer initialized with 8192 tokens
+[NeMo E 2026-04-23 16:49:45 common:644] Model instantiation failed!
+    Target class:	nemo.collections.asr.models.rnnt_bpe_models.EncDecRNNTBPEModel
+    Error(s):	No CUDA GPUs are available
+    Traceback (most recent call last):
+      File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/classes/common.py", line 621, in from_config_dict
+        instance = imported_cls(cfg=config, trainer=trainer)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/collections/asr/models/rnnt_bpe_models.py", line 315, in __init__
+        super().__init__(cfg=cfg, trainer=trainer)
+      File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/collections/asr/models/rnnt_models.py", line 63, in __init__
+        super().__init__(cfg=cfg, trainer=trainer)
+      File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/classes/modelPT.py", line 157, in __init__
+        if torch.cuda.is_available() and torch.cuda.current_device() is not None:
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1148, in current_device
+        _lazy_init()
+      File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+        torch._C._cuda_init()
+    RuntimeError: No CUDA GPUs are available
+    
+Traceback (most recent call last):
+  File "/home/jivraj/straive/dictation-evaluation/scripts/run_parakeet.py", line 102, in <module>
+    main()
+  File "/home/jivraj/straive/dictation-evaluation/scripts/run_parakeet.py", line 48, in main
+    model = nemo_asr.models.ASRModel.from_pretrained(model_name=MODEL_ID)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/classes/common.py", line 876, in from_pretrained
+    instance = class_.restore_from(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/connectors/save_restore_connector.py", line 270, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/connectors/save_restore_connector.py", line 191, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/classes/common.py", line 645, in from_config_dict
+    raise e
+  File "/home/jivraj/straive/dictation-evaluation/.venv/lib/python3.12/site-packages/nemo/core/classes/common.py", line 637, in from_config_dict
+    instance = cls(cfg=config, trainer=trainer)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Can't instantiate abstract class ASRModel without an implementation for abstract methods 'setup_training_data', 'setup_validation_data'

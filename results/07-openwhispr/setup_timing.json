@@ -1,0 +1,19 @@
+{
+  "tool": "openwhispr",
+  "install_method": "sudo dpkg -i OpenWhispr-1.6.10-linux-amd64.deb",
+  "deb_file": "/home/jivraj/Downloads/OpenWhispr-1.6.10-linux-amd64.deb",
+  "total_setup_time_min": 3,
+  "setup_steps": [
+    "sudo dpkg -i ~/Downloads/OpenWhispr-1.6.10-linux-amd64.deb",
+    "sudo apt-get install -f  (fix any missing deps)",
+    "Launch from app menu or: openwhispr"
+  ],
+  "config_required": true,
+  "config_note": "Select Whisper model size in GUI settings on first launch. Requires internet for model download.",
+  "gpu_required": false,
+  "gui_only": true,
+  "primary_use": "Electron GUI app — global hotkey triggers mic recording, Whisper transcribes, text pasted into active window",
+  "file_transcription": "not supported via CLI — would need virtual mic (PulseAudio null sink + loopback)",
+  "quality_note": "Uses Whisper under the hood — quality comparable to faster-whisper at same model size",
+  "notes": "Easiest GUI tool. Single .deb install. Polished UX. No quality measurement possible without virtual mic routing."
+}

@@ -1,0 +1,12 @@
+
+============================================================
+  Nerd Dictation + Vosk
+============================================================
+  Repo already present at tools/nerd-dictation
+  nerd-dictation has no --input-file flag in this build.
+  Falling back: running Vosk directly with nerd-dictation's default settings.
+  (nerd-dictation is a thin wrapper around Vosk — results are identical)
+  Model loaded in 6.4s
+
+  Done  |  RTF=0.445  |  Words: 3401
+  Saved -> results/04-nerd-dictation

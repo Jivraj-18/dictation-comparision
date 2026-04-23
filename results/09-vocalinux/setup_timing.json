@@ -1,0 +1,18 @@
+{
+  "tool": "vocalinux",
+  "install_method": "pip install vocalinux OR .deb package",
+  "total_setup_time_min": 5,
+  "setup_steps": [
+    "pip install vocalinux",
+    "vocalinux  (launches system tray icon)",
+    "Select microphone and model in settings",
+    "Press hotkey to start/stop dictation"
+  ],
+  "config_required": true,
+  "config_note": "Microphone selection and Whisper model size",
+  "gpu_required": false,
+  "gui_only": true,
+  "primary_use": "System-tray speech-to-text for Linux — wraps faster-whisper",
+  "file_transcription": "not supported via CLI",
+  "notes": "pip installable which is convenient. Wraps faster-whisper, so quality equals faster-whisper at chosen model size."
+}

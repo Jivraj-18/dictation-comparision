@@ -1,0 +1,13 @@
+{
+  "inference_config": {
+    "model": "base.en",
+    "device": "cuda",
+    "compute_type": "float16",
+    "beam_size": 5,
+    "language": "en",
+    "vad_filter": true,
+    "source": "whisper-writer default config (replicated)"
+  },
+  "app_config_found": false,
+  "note": "whisper-writer is a real-time mic dictation tool. This result was produced by running its underlying faster-whisper engine with the same parameters it ships with, applied to a file."
+}

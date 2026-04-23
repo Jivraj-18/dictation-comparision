@@ -1,0 +1,21 @@
+[project]
+name = "dictation-evaluation"
+version = "0.1.0"
+description = "Evaluation of Linux dictation tools: faster-whisper, Vosk, Parakeet, whisper-writer, Nerd Dictation, WhisperFlow"
+requires-python = ">=3.12"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "vosk>=0.3.45",
+    "jiwer>=3.1.0",
+    "torch>=2.11.0",
+    "nemo-toolkit[asr]>=2.7.2",
+    "ctranslate2>=4.7.1",
+    "transformers>=4.57.6",
+    "numpy>=2.4.4",
+    "scipy>=1.17.0",
+    "whisper-normalizer>=0.1.12",
+]
+
+[tool.uv]
+# Re-use the existing .venv — do not recreate
+managed = false

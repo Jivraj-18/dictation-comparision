@@ -1,0 +1,33 @@
+Found 7 transcripts: aistudio, 01-faster-whisper/medium, 01-faster-whisper/small, 02-vosk/vosk-model-en-us-0.22, 02-vosk/vosk-model-small-en-us-0.15, 03-whisper-writer, 04-nerd-dictation
+  aistudio: 2905 words, 692 unique, TTR=0.2382, ngram_repeat=0.0303
+  01-faster-whisper/medium: 3374 words, 753 unique, TTR=0.2232, ngram_repeat=0.0362
+  01-faster-whisper/small: 3229 words, 730 unique, TTR=0.2261, ngram_repeat=0.0338
+  02-vosk/vosk-model-en-us-0.22: 3401 words, 995 unique, TTR=0.2926, ngram_repeat=0.0191
+  02-vosk/vosk-model-small-en-us-0.15: 3604 words, 955 unique, TTR=0.265, ngram_repeat=0.0161
+  03-whisper-writer: 3283 words, 743 unique, TTR=0.2263, ngram_repeat=0.0347
+  04-nerd-dictation: 3401 words, 995 unique, TTR=0.2926, ngram_repeat=0.0191
+
+Intrinsic metrics saved -> metrics/intrinsic.json
+  WER(aistudio ↔ 01-faster-whisper/medium): 0.3683  CER: 0.3021
+  WER(aistudio ↔ 01-faster-whisper/small): 0.3897  CER: 0.3258
+  WER(aistudio ↔ 02-vosk/vosk-model-en-us-0.22): 0.6482  CER: 0.4888
+  WER(aistudio ↔ 02-vosk/vosk-model-small-en-us-0.15): 0.715  CER: 0.5147
+  WER(aistudio ↔ 03-whisper-writer): 0.4117  CER: 0.3364
+  WER(aistudio ↔ 04-nerd-dictation): 0.6482  CER: 0.4888
+  WER(01-faster-whisper/medium ↔ 01-faster-whisper/small): 0.134  CER: 0.0937
+  WER(01-faster-whisper/medium ↔ 02-vosk/vosk-model-en-us-0.22): 0.4357  CER: 0.286
+  WER(01-faster-whisper/medium ↔ 02-vosk/vosk-model-small-en-us-0.15): 0.5095  CER: 0.3202
+  WER(01-faster-whisper/medium ↔ 03-whisper-writer): 0.1915  CER: 0.1295
+  WER(01-faster-whisper/medium ↔ 04-nerd-dictation): 0.4357  CER: 0.286
+  WER(01-faster-whisper/small ↔ 02-vosk/vosk-model-en-us-0.22): 0.4382  CER: 0.2947
+  WER(01-faster-whisper/small ↔ 02-vosk/vosk-model-small-en-us-0.15): 0.5225  CER: 0.3387
+  WER(01-faster-whisper/small ↔ 03-whisper-writer): 0.174  CER: 0.1159
+  WER(01-faster-whisper/small ↔ 04-nerd-dictation): 0.4382  CER: 0.2947
+  WER(02-vosk/vosk-model-en-us-0.22 ↔ 02-vosk/vosk-model-small-en-us-0.15): 0.4569  CER: 0.2844
+  WER(02-vosk/vosk-model-en-us-0.22 ↔ 03-whisper-writer): 0.4087  CER: 0.2715
+  WER(02-vosk/vosk-model-en-us-0.22 ↔ 04-nerd-dictation): 0.0  CER: 0.0
+  WER(02-vosk/vosk-model-small-en-us-0.15 ↔ 03-whisper-writer): 0.4573  CER: 0.2997
+  WER(02-vosk/vosk-model-small-en-us-0.15 ↔ 04-nerd-dictation): 0.4312  CER: 0.2759
+  WER(03-whisper-writer ↔ 04-nerd-dictation): 0.4234  CER: 0.2861
+
+Pairwise matrices saved -> metrics/

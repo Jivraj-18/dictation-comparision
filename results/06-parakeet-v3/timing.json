@@ -1,0 +1,13 @@
+{
+  "tool": "parakeet-tdt",
+  "model_id": "nvidia/parakeet-tdt-0.6b-v3",
+  "device": "cuda",
+  "precision": "fp16",
+  "chunk_duration_s": 30,
+  "total_chunks": 75,
+  "audio_duration_s": 2222.089,
+  "model_load_s": 12.52,
+  "transcribe_wall_s": 12.04,
+  "rtf": 0.0054,
+  "word_count": 3597
+}

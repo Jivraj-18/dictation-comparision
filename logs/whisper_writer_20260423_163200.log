@@ -1,0 +1,20 @@
+
+============================================================
+  whisper-writer  |  (replicating default config via faster-whisper)
+============================================================
+  Cloning whisper-writer ...
+  Cloned to tools/whisper-writer
+
+  Config to use:
+    model: base.en
+    device: cuda
+    compute_type: float16
+    beam_size: 5
+    language: en
+    vad_filter: True
+    source: whisper-writer default config (replicated)
+  Model loaded in 26.7s
+
+  Done in 75.6s  |  RTF=0.034
+  Segments: 321  |  Words: 3283
+  Saved -> results/03-whisper-writer

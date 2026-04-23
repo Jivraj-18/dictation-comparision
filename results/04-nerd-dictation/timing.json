@@ -1,0 +1,9 @@
+{
+  "tool": "nerd-dictation",
+  "underlying_engine": "vosk",
+  "audio_duration_s": 2222.089,
+  "transcribe_wall_s": 988.5,
+  "rtf": 0.4449,
+  "word_count": 3401,
+  "method": "vosk-direct-equivalent"
+}

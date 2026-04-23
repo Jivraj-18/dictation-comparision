@@ -1,0 +1,14 @@
+{
+  "tool": "faster-whisper",
+  "model_size": "medium",
+  "device": "cuda",
+  "compute_type": "float16",
+  "audio_duration_s": 2222.089,
+  "model_load_s": 177.2,
+  "transcribe_wall_s": 142.54,
+  "rtf": 0.0641,
+  "detected_language": "en",
+  "language_probability": 1,
+  "segment_count": 518,
+  "word_count": 3374
+}
